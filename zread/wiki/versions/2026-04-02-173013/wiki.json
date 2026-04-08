@@ -1,0 +1,186 @@
+{
+  "id": "2026-04-02-173013",
+  "generated_at": "2026-04-02T09:30:13.038835Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-shu",
+      "title": "项目概述",
+      "file": "1-xiang-mu-gai-shu.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-shang-shou",
+      "title": "快速上手",
+      "file": "2-kuai-su-shang-shou.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-huan-jing-zhen-duan-gong-ju",
+      "title": "环境诊断工具",
+      "file": "3-huan-jing-zhen-duan-gong-ju.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-zheng-ti-jia-gou-gai-lan",
+      "title": "整体架构概览",
+      "file": "4-zheng-ti-jia-gou-gai-lan.md",
+      "section": "深度解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-queryenginehe-xin-yin-qing",
+      "title": "QueryEngine核心引擎",
+      "file": "5-queryenginehe-xin-yin-qing.md",
+      "section": "深度解析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-gong-ju-ding-yi-yu-zhu-ce-ji-zhi",
+      "title": "工具定义与注册机制",
+      "file": "6-gong-ju-ding-yi-yu-zhu-ce-ji-zhi.md",
+      "section": "深度解析",
+      "group": "工具系统架构",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-quan-xian-kong-zhi-mo-xing",
+      "title": "权限控制模型",
+      "file": "7-quan-xian-kong-zhi-mo-xing.md",
+      "section": "深度解析",
+      "group": "工具系统架构",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-gong-ju-shi-xian-zui-jia-shi-jian",
+      "title": "工具实现最佳实践",
+      "file": "8-gong-ju-shi-xian-zui-jia-shi-jian.md",
+      "section": "深度解析",
+      "group": "工具系统架构",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-ming-ling-zhu-ce-yu-lei-xing-xi-tong",
+      "title": "命令注册与类型系统",
+      "file": "9-ming-ling-zhu-ce-yu-lei-xing-xi-tong.md",
+      "section": "深度解析",
+      "group": "命令系统设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-chang-yong-ming-ling-jie-xi",
+      "title": "常用命令解析",
+      "file": "10-chang-yong-ming-ling-jie-xi.md",
+      "section": "深度解析",
+      "group": "命令系统设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-apike-hu-duan-yu-ren-zheng-liu-cheng",
+      "title": "API客户端与认证流程",
+      "file": "11-apike-hu-duan-yu-ren-zheng-liu-cheng.md",
+      "section": "深度解析",
+      "group": "服务层集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "12-mcpxie-yi-ji-cheng",
+      "title": "MCP协议集成",
+      "file": "12-mcpxie-yi-ji-cheng.md",
+      "section": "深度解析",
+      "group": "服务层集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-shang-xia-wen-ya-suo-fu-wu",
+      "title": "上下文压缩服务",
+      "file": "13-shang-xia-wen-ya-suo-fu-wu.md",
+      "section": "深度解析",
+      "group": "服务层集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "14-inkxuan-ran-qi-he-xin",
+      "title": "Ink渲染器核心",
+      "file": "14-inkxuan-ran-qi-he-xin.md",
+      "section": "深度解析",
+      "group": "终端UI框架",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-zhu-ti-yu-yang-shi-xi-tong",
+      "title": "主题与样式系统",
+      "file": "15-zhu-ti-yu-yang-shi-xi-tong.md",
+      "section": "深度解析",
+      "group": "终端UI框架",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "16-guan-jian-jiao-hu-zu-jian",
+      "title": "关键交互组件",
+      "file": "16-guan-jian-jiao-hu-zu-jian.md",
+      "section": "深度解析",
+      "group": "终端UI框架",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-appstatejia-gou-she-ji",
+      "title": "AppState架构设计",
+      "file": "17-appstatejia-gou-she-ji.md",
+      "section": "深度解析",
+      "group": "状态管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "18-react-hooksti-xi",
+      "title": "React Hooks体系",
+      "file": "18-react-hooksti-xi.md",
+      "section": "深度解析",
+      "group": "状态管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-yuan-cheng-kong-zhi-zhu-xun-huan",
+      "title": "远程控制主循环",
+      "file": "19-yuan-cheng-kong-zhi-zhu-xun-huan.md",
+      "section": "深度解析",
+      "group": "Bridge通信架构",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-hui-hua-guan-li-yu-jwtren-zheng",
+      "title": "会话管理与JWT认证",
+      "file": "20-hui-hua-guan-li-yu-jwtren-zheng.md",
+      "section": "深度解析",
+      "group": "Bridge通信架构",
+      "level": "Advanced"
+    },
+    {
+      "slug": "21-te-xing-kai-guan-yu-dai-ma-cai-jian",
+      "title": "特性开关与代码裁剪",
+      "file": "21-te-xing-kai-guan-yu-dai-ma-cai-jian.md",
+      "section": "深度解析",
+      "group": "高级特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "22-duo-zhi-neng-ti-xie-zuo-mo-shi",
+      "title": "多智能体协作模式",
+      "file": "22-duo-zhi-neng-ti-xie-zuo-mo-shi.md",
+      "section": "深度解析",
+      "group": "高级特性",
+      "level": "Advanced"
+    },
+    {
+      "slug": "23-vimmo-shi-shi-xian",
+      "title": "Vim模式实现",
+      "file": "23-vimmo-shi-shi-xian.md",
+      "section": "深度解析",
+      "group": "高级特性",
+      "level": "Advanced"
+    }
+  ]
+}
